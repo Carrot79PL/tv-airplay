@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay</string>
+    <string name="notification_channel">AirPlay</string>
+    <string name="notification_title">AirPlay działa</string>
+    <string name="notification_text">Telewizor czeka na połączenie</string>
+    <string name="notification_pin_title">Kod AirPlay</string>
+    <string name="notification_pin_text">Kod: %1$s</string>
+    <string name="stop_service">Wyłącz</string>
+    <string name="cd_pip">Mały obraz</string>
+    <string name="cd_play_pause">Odtwórz lub wstrzymaj</string>
+    <string name="select_playback_speed">Szybkość odtwarzania</string>
+    <string name="cd_reset_speed">Przywróć szybkość</string>
+    <string name="skip_silence">Pomijaj ciszę</string>
+    <string name="cd_back">Wstecz</string>
+    <string name="gesture_seek_seconds">%1$d s</string>
+</resources>
